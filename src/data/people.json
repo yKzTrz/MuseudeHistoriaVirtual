@@ -1,0 +1,162 @@
+[
+  {
+    "id": "leonardo-da-vinci",
+    "name": "Leonardo da Vinci",
+    "bio": "Leonardo da Vinci (1452–1519) foi um gênio do Renascimento italiano, conhecido por unir arte e ciência de forma única. Pintor de obras como Mona Lisa e A Última Ceia, também se destacou como inventor, engenheiro e estudioso da anatomia e da natureza. Sua curiosidade e criatividade ilimitadas o tornaram um símbolo do espírito renascentista e do desejo humano de compreender o mundo.",
+    "image": "/fotos/leonardo.jpg",
+    "quotes": [
+      "A simplicidade é a sofisticação máxima.",
+      "Aprender é a única coisa que a mente nunca se cansa, nunca teme e nunca se arrepende."
+    ]
+  },
+  {
+    "id": "vincent-van-gogh",
+    "name": "Vincent van Gogh",
+    "bio": "Vincent van Gogh (1853–1890) foi um pintor holandês pós-impressionista conhecido por sua intensa expressão emocional e uso vibrante das cores. Apesar de ter vendido poucos quadros em vida, criou mais de duas mil obras, incluindo Noite Estrelada e Girassóis. Sua arte, marcada por paixão e sofrimento, influenciou profundamente a pintura moderna e o tornou um dos artistas mais admirados da história.",
+    "image": "/fotos/VanGogh.jpg",
+    "quotes": [
+      "Eu sonho minha pintura, e então eu pinto meu sonho.",
+      "Se você ouvir uma voz dentro de você dizendo 'você não pode pintar', então pinte, e essa voz será silenciada."
+    ]
+  },
+  {
+    "id": "martin-luther-king-jr",
+    "name": "Martin Luther King Jr.",
+    "bio": "Martin Luther King Jr. (1929–1968) foi um líder e ativista norte-americano que se tornou o principal símbolo da luta pelos direitos civis nos Estados Unidos. Defensor da igualdade racial e da resistência pacífica, ficou famoso por discursos inspiradores, como I Have a Dream. Sua coragem e dedicação à justiça social transformaram o mundo e deixaram um legado de esperança e liberdade.",
+    "image": "/fotos/martin.jpg",
+    "quotes": [
+      "Eu tenho um sonho.",
+      "A injustiça em qualquer lugar é uma ameaça à justiça em todo lugar."
+    ]
+  },
+  {
+    "id": "arthur-schopenhauer",
+    "name": "Arthur Schopenhauer",
+    "bio": "Arthur Schopenhauer (1788–1860) foi um filósofo alemão conhecido por sua visão pessimista da existência e por influenciar profundamente o pensamento moderno. Em sua obra O Mundo como Vontade e Representação, defendeu que o sofrimento é parte essencial da vida humana, guiada por desejos incessantes. Apesar de ser pouco reconhecido em vida, suas ideias inspiraram gerações de artistas e pensadores.",
+    "image": "/fotos/arthurschopenhauer.jpg",
+    "quotes": [
+      "A vida é um pêndulo que oscila entre a dor e o tédio.",
+      "A felicidade pertence àqueles que se bastam a si mesmos."
+    ]
+  },
+  {
+    "id": "napoleao-bonaparte",
+    "name": "Napoleão Bonaparte",
+    "bio": "Napoleão Bonaparte (1769–1821) foi um líder militar e imperador francês que marcou profundamente a história da Europa. Brilhante estrategista, conquistou grande parte do continente e promoveu reformas políticas e sociais que modernizaram a França. Apesar de sua queda e exílio, é lembrado como um dos maiores comandantes da história e símbolo de ambição, poder e genialidade militar.",
+    "image": "/fotos/napoleao.jpg",
+    "quotes": [
+      "A imaginação governa o mundo.",
+      "A vitória pertence ao mais perseverante."
+    ]
+  },
+  {
+    "id": "getulio-vargas",
+    "name": "Getúlio Vargas",
+    "bio": "Getúlio Vargas (1882–1954) foi um político e líder brasileiro que governou o país por quase duas décadas, sendo uma das figuras mais influentes da história do Brasil. Conhecido como “Pai dos Pobres”, implantou leis trabalhistas, modernizou a economia e buscou fortalecer a identidade nacional. Seu governo autoritário também gerou controvérsias, mas seu legado marcou profundamente a política e o desenvolvimento do país.",
+    "image": "/fotos/getulio-vargas.jpg",
+    "quotes": [
+      "Saio da vida para entrar na história.",
+      "O petróleo é nosso!"
+    ]
+  },
+  {
+    "id": "friedrich-nietzsche",
+    "name": "Friedrich Nietzsche",
+    "bio": "Friedrich Nietzsche (1844–1900) foi um filósofo alemão que revolucionou o pensamento ocidental com suas ideias sobre moral, religião e existência. Crítico do cristianismo tradicional e da passividade humana, defendeu o conceito do Übermensch (além-do-homem) e a superação dos valores antigos. Sua escrita poética e provocadora influenciou profundamente a filosofia, a arte e a psicologia moderna.",
+    "image": "/fotos/friedrich.jpg",
+    "quotes": [
+      "Deus está morto.",
+      "Aquilo que não me mata, me fortalece."
+    ]
+  },
+  {
+    "id": "socrates",
+    "name": "Sócrates",
+    "bio": "Sócrates (470–399 a.C.) foi um filósofo grego considerado o pai da filosofia ocidental. Conhecido por ensinar por meio do diálogo e da reflexão, acreditava que o verdadeiro conhecimento nasce da consciência da própria ignorância. Viveu em Atenas e dedicou sua vida à busca da verdade e da virtude. Sua morte, ao beber cicuta, tornou-se símbolo de coragem e fidelidade às próprias ideias.",
+    "image": "/fotos/socrates.jpg",
+    "quotes": [
+      "Só sei que nada sei.",
+      "Conhece-te a ti mesmo."
+    ]
+  },
+  {
+    "id": "sabotage",
+    "name": "Sabotage",
+    "bio": "Sabotage (1973–2003) foi um rapper e compositor brasileiro considerado um dos maiores nomes do rap nacional. Nascido na periferia de São Paulo, transformou suas vivências em letras que retratavam a realidade das ruas com poesia e consciência social. Seu único álbum, Rap é Compromisso!, tornou-se um marco do gênero. Mesmo com uma carreira curta, seu legado continua influenciando gerações de artistas.",
+    "image": "/fotos/sabotage.jpg",
+    "quotes": [
+      "Respeito é pra quem tem.",
+      "O rap é compromisso, não é viagem."
+    ]
+  },
+  {
+    "id": "diogenes",
+    "name": "Diógenes de Sinope",
+    "bio": "Diógenes de Sinope (c. 412–323 a.C.) foi um filósofo grego da escola cínica, conhecido por sua vida simples e atitudes provocadoras. Defendia a autossuficiência, a honestidade e a rejeição das convenções sociais, vivendo muitas vezes nas ruas e em um barril. Suas ações e ensinamentos buscavam despertar nas pessoas o verdadeiro sentido da liberdade e da virtude.",
+    "image": "/fotos/diogenes.jpg",
+    "quotes": [
+      "Procuro um homem honesto.",
+      "A vida é simples, mas nós insistimos em torná-la complicada."
+    ]
+  },
+  {
+    "id": "charles-darwin",
+    "name": "Charles Darwin",
+    "bio": "Charles Darwin (1809–1882) foi um naturalista e biólogo britânico conhecido por desenvolver a teoria da evolução por seleção natural. Suas observações durante a viagem do HMS Beagle levaram-no a compreender como as espécies se adaptam ao meio ambiente ao longo do tempo. Suas ideias revolucionaram a biologia e transformaram a maneira como entendemos a vida na Terra.",
+    "image": "/fotos/charles.jpg",
+    "quotes": [
+      "Não é o mais forte da espécie que sobrevive, nem o mais inteligente, mas sim aquele que melhor se adapta às mudanças.",
+      "Há grandeza nesta visão da vida."
+    ]
+  },
+  {
+    "id": "john-f-kennedy",
+    "name": "John F. Kennedy",
+    "bio": "John F. Kennedy (1917–1963) foi o 35º presidente dos Estados Unidos e um dos líderes mais carismáticos do século XX. Conhecido por sua visão progressista, defendeu os direitos civis, o avanço da ciência e a exploração espacial. Seu mandato, marcado por momentos de tensão como a Crise dos Mísseis de Cuba, foi interrompido por seu assassinato, tornando-o um símbolo de esperança e idealismo político.",
+    "image": "/fotos/john.jpg",
+    "quotes": [
+      "Não pergunte o que seu país pode fazer por você, pergunte o que você pode fazer por seu país.",
+      "A mudança é a lei da vida. E aqueles que olham apenas para o passado ou para o presente, certamente perderão o futuro."
+    ]
+  },
+  {
+    "id": "michelangelo",
+    "name": "Michelangelo",
+    "bio": "Michelangelo (1475–1564) foi um artista e escultor italiano do Renascimento, famoso por seu talento excepcional na pintura, escultura e arquitetura. Criou obras-primas como a estátua de David e os afrescos da Capela Sistina, combinando técnica impecável e profundo senso estético. Sua arte influenciou gerações e consolidou seu legado como um dos maiores gênios da história.",
+    "image": "/fotos/michelangelo.jpg",
+    "quotes": [
+      "Ainda aprendo.",
+      "O gênio é a paciência eterna."
+    ]
+  },
+  {
+    "id": "nikola-tesla",
+    "name": "Nikola Tesla",
+    "bio": "Nikola Tesla (1856–1943) foi um inventor, engenheiro e visionário sérvio-americano, conhecido por suas contribuições fundamentais à eletricidade e ao magnetismo. Desenvolveu o sistema de corrente alternada (AC), transformadores e motores elétricos, e imaginou tecnologias avançadas que inspiraram gerações. Sua genialidade e visão futurista fizeram dele um dos maiores inventores da história.",
+    "image": "/fotos/nikolas.jpg",
+    "quotes": [
+      "O presente é deles; o futuro, para o qual eu realmente trabalhei, é meu.",
+      "Se você quer descobrir os segredos do universo, pense em termos de energia, frequência e vibração."
+    ]
+  },
+  {
+    "id": "platao",
+    "name": "Platão",
+    "bio": "Platão (427–347 a.C.) foi um filósofo grego e aluno de Sócrates, fundador da Academia de Atenas, a primeira instituição de ensino superior do mundo ocidental. Suas obras, em forma de diálogos, exploram temas como justiça, conhecimento, política e a natureza da realidade. Platão influenciou profundamente a filosofia ocidental e o pensamento humano por séculos.",
+    "image": "/fotos/platao.jpg",
+    "quotes": [
+      "A sabedoria começa na admiração.",
+      "O homem é a medida de todas as coisas."
+    ]
+  },
+  {
+    "id": "al-capone",
+    "name": "Al Capone",
+    "bio": "Al Capone (1899–1947) foi um dos mais famosos gângsteres norte-americanos, líder do crime organizado em Chicago durante a década de 1920. Conhecido pelo contrabando de bebidas na Lei Seca, violência e extravagância, tornou-se símbolo do crime urbano nos Estados Unidos. Apesar de sua notoriedade, acabou preso por sonegação de impostos, mas seu legado criminal permanece lendário.",
+    "image": "/fotos/capone.jpg",
+    "quotes": [
+      "Eu sou apenas um homem de negócios, dando às pessoas o que elas querem.",
+      "Você pode conseguir muito mais com uma palavra gentil e uma arma do que apenas com uma palavra gentil."
+    ]
+  }
+]
